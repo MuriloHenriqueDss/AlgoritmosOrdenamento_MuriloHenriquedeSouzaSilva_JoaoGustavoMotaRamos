@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade Prática - Algoritmos de Ordenamento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Algoritmos de Ordenamento</h1>
+        <p>Desenvolvimento Web com HTML, CSS e JavaScript</p>
+    </header>
+
+    <main>
+        <section class="input-section">
+            <h2>1. Entrada de Dados</h2>
+            <p>Digite uma sequência de números separados por vírgula (ex: 5, 3, 8, 1, 9)</p>
+            <input type="text" id="inputNumbers" placeholder="Ex: 12, 5, 20, 1, 15">
+            <div class="input-buttons">
+                <button onclick="loadArray()">Carregar Lista</button>
+                <button onclick="generateRandomArray()" class="random-btn">Gerar Aleatório (10 números)</button>
+            </div>
+        </section>
+
+        <section class="display-section">
+            <h2>2. Resultados</h2>
+            <div class="result-box">
+                <p><strong>Lista Original:</strong> <span id="originalArray"></span></p>
+                <p><strong>Lista Ordenada:</strong> <span id="sortedResult"></span></p>
+                <p><strong>Algoritmo Executado:</strong> <span id="executedAlgorithm">Nenhum</span></p>
+                <p><strong>Comparações:</strong> <span id="comparisonCount">0</span></p>
+                <p><strong>Trocas/Movimentos:</strong> <span id="swapCount">0</span></p>
+            </div>
+        </section>
+
+        <section class="controls-section">
+            <h2>3. Executar Algoritmos</h2>
+            <div class="button-group">
+                <button onclick="startSort('bubble')">Executar Bubble Sort</button>
+                <button onclick="startSort('selection')">Executar Selection Sort</button>
+                <button onclick="startSort('insertion')">Executar Insertion Sort</button>
+                <button onclick="startSort('merge')">Executar Merge Sort</button>
+            </div>
+        </section>
+        
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
